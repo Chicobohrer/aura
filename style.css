@@ -1,0 +1,193 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    /* IMAGEM DE FUNDO ESPACIAL */
+    background-color: #080d20;
+    background-image:
+        linear-gradient(
+            rgba(4, 8, 25, 0.35),
+            rgba(4, 8, 25, 0.55)
+        ),
+        url("imagem/fundo-espacial.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #f1f5ff;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 35px 10px;
+}
+
+.subtitulo {
+    color: #00e5ff;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 65px);
+    color: white;
+    letter-spacing: 5px;
+    margin: 10px 0;
+}
+
+h1 span {
+    color: #00e5ff;
+}
+
+header > p:last-child {
+    color: #b9c6e4;
+}
+
+main {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+form, #resultado {
+    background: rgba(17, 26, 51, 0.88);
+    backdrop-filter: blur(5px);
+    border: 1px solid #26385e;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 0 30px #00e5ff20;
+}
+
+h2 {
+    color: #00e5ff;
+    margin-bottom: 18px;
+    margin-top: 12px;
+}
+
+form > label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="date"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #405477;
+    background: #080d20;
+    color: white;
+    font-size: 16px;
+}
+
+.instrucao {
+    color: #b9c6e4;
+    margin-bottom: 18px;
+}
+
+fieldset {
+    border: 1px solid #354969;
+    border-radius: 10px;
+    padding: 16px;
+    margin: 18px 0;
+}
+
+legend {
+    color: #00e5ff;
+    padding: 0 8px;
+    font-weight: bold;
+}
+
+fieldset label {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+fieldset label:hover {
+    background: #1b2b4c;
+}
+
+input[type="radio"] {
+    margin-top: 5px;
+    accent-color: #00e5ff;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #00d9f5;
+    color: #081020;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #83f2ff;
+    transform: translateY(-2px);
+}
+
+#resultado {
+    margin-top: 25px;
+    text-align: center;
+}
+
+#resultado img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    border: 1px solid #00e5ff;
+    margin: 18px 0;
+}
+
+#resultado p {
+    margin: 10px 0;
+}
+
+.perfil-categoria {
+    color: #00e5ff;
+    font-weight: bold;
+}
+
+.mensagem {
+    color: #b9c6e4;
+}
+
+footer {
+    text-align: center;
+    color: #8191b4;
+    font-size: 12px;
+    margin: 35px 0 10px;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 12px;
+    }
+
+    form, #resultado {
+        padding: 18px;
+    }
+
+    h1 {
+        letter-spacing: 2px;
+    }
+}
